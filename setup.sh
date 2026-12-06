@@ -301,6 +301,7 @@ fi
 # aerospace  — tiling window manager (tap required, not in core Homebrew)
 # ice        — menu bar management
 # orbstack   — lightweight Docker/Linux VM alternative to Docker Desktop
+# tailscale-app — Tailscale VPN app (the `tailscale` formula is only the CLI)
 cask discord
 cask firefox
 cask google-chrome
@@ -317,6 +318,7 @@ cask linear-linear
 cask notion
 cask bruno
 cask postgres-unofficial
+cask tailscale-app
 
 # — App Store apps ———————————————————————————————————————————————————————————————
 mas_install 1091189122 "Bear"
@@ -560,6 +562,7 @@ login_item Krisp
 login_item Linear
 login_item Bruno
 login_item Run
+login_item Tailscale
 
 # — App Store —————————————————————————————————————————————————————————————————
 echo "Applying macOS defaults: App Store..."
