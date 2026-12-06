@@ -16,7 +16,8 @@
     "plannotator@plannotator": true,
     "dev-workflow@deseretbook": false,
     "cycle-retro@deseretbook": true,
-    "field-guide@deseretbook": true
+    "field-guide@deseretbook": true,
+    "plannotator-run@plannotator": true
   },
   "extraKnownMarketplaces": {
     "deseretbook": {
