@@ -1,11 +1,11 @@
 ---
-name: do-work
-description: Run the full Development Workflow for any code change — from Linear issue through draft PR. Use for every task that touches code, no matter how small, not just when the user invokes /do-work. Also use when the user kicks off a feature, bug fix, or refactor, or asks to "start a task" or "follow the full workflow." Creates a tracked 14-step checklist and gates progression so no step is skipped or reordered.
+name: dev
+description: Run the full Development Workflow for any code change — from Linear issue through draft PR. Use for every task that touches code, no matter how small, not just when the user invokes /dev. Also use when the user kicks off a feature, bug fix, or refactor, or asks to "start a task" or "follow the full workflow." Creates a tracked 14-step checklist and gates progression so no step is skipped or reordered.
 ---
 
 # Development Workflow
 
-Orchestrate the full 14-step workflow for every code change, regardless of size. Per `~/.claude/rules/do-work-always.md`, invoke this skill proactively as soon as a task will touch code — don't wait for the user to run `/do-work`. Each step must be completed and verified before moving to the next.
+Orchestrate the full 14-step workflow for every code change, regardless of size. Per `~/.claude/rules/dev-always.md`, invoke this skill proactively as soon as a task will touch code — don't wait for the user to run `/dev`. Each step must be completed and verified before moving to the next.
 
 The substance for each step lives in slash commands, other skills, or rule files (already loaded in global context). This skill is the orchestrator — keep work moving through the checklist, do not duplicate guidance from those sources.
 

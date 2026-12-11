@@ -21,8 +21,8 @@ Current symlinks:
 - `fish/` → `~/.config/fish`
 - `ghostty/` → `~/.config/ghostty`
 - `claude/skills/` → `~/.claude/skills` (personal Claude Code skills, one `<name>/SKILL.md` per skill; the `plannotator*` dirs Plannotator's installer writes here are gitignored, not tracked)
-- `claude/agents/` → `~/.claude/agents` (personal subagents the do-work planning and review skills call)
-- `claude/rules/` → `~/.claude/rules` (guideline docs referenced by skills, e.g. do-work)
+- `claude/agents/` → `~/.claude/agents` (personal subagents the dev planning and review skills call)
+- `claude/rules/` → `~/.claude/rules` (global guideline docs Claude Code loads for every project, plus the ones the dev skill references)
 - `claude/settings.json` → `~/.claude/settings.json` (the rest of `~/.claude` is untracked runtime state)
 - `gitconfig` → `~/.gitconfig`
 - `gitmessage` → `~/.gitmessage`

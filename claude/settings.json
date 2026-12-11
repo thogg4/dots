@@ -14,16 +14,25 @@
     "ruby-lsp@claude-plugins-official": true,
     "swift-lsp@claude-plugins-official": true,
     "plannotator@plannotator": true,
-    "dev-workflow@deseretbook": false,
     "cycle-retro@deseretbook": true,
     "field-guide@deseretbook": true,
-    "plannotator-run@plannotator": true
+    "plannotator-run@plannotator": true,
+    "typesafe@typesafe-ai": true,
+    "ci-review@deseretbook": true,
+    "linear-ticket-interview@deseretbook": true,
+    "dev@deseretbook": false
   },
   "extraKnownMarketplaces": {
     "deseretbook": {
       "source": {
         "source": "git",
         "url": "git@github.com:deseretbook/claude-plugins.git"
+      }
+    },
+    "typesafe-ai": {
+      "source": {
+        "source": "github",
+        "repo": "typesafe-ai/skills"
       }
     }
   },
