@@ -19,7 +19,7 @@ Launch all of the agents below simultaneously and wait for all to complete:
 
 1. **Code review** - `@code-reviewer` - Bugs, logic errors, and code quality.
 2. **Functionality review** - `@manual-tester` - Verify the changes work as expected.
-3. **Architecture review** - launch a `general-purpose` subagent to review the changes for architectural soundness: fit with the existing architecture, coupling, cohesion, separation of concerns, and long-term maintainability.
+3. **Architecture review** - `@architecture-strategist` - Architectural soundness.
 4. **Silent failure review** - `@silent-failure-hunter` - Silent failures, inadequate error handling, and inappropriate fallback behavior.
 5. **Test coverage review** - `@test-coverage-reviewer` - Adequate test coverage.
 6. **Test design review** - launch a `general-purpose` subagent that runs the `/test-design-review` skill against the tests we've added or changed.
