@@ -58,7 +58,7 @@ Follow the **Automated Testing** guidelines (`~/.claude/rules/automated-testing.
 Confirm tests, linters, and other checks pass. In most projects this is `chp`. Fix any failures before proceeding.
 
 ### 10. Simplify
-Run the `/simplify` skill. **For Rails projects**, also launch `@rails-simplifier:rails-simplifier` in parallel.
+Run the `/simplify` skill. **For Rails projects**, also run the `rails-simplifier:simplify` skill if it's installed; if it isn't, note that in the Final report.
 
 ### 11. Review
 Run the `/review` skill. Address feedback; re-run targeted reviewers if follow-up is warranted.

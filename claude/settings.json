@@ -20,7 +20,8 @@
     "typesafe@typesafe-ai": true,
     "ci-review@deseretbook": true,
     "linear-ticket-interview@deseretbook": true,
-    "dev@deseretbook": false
+    "dev@deseretbook": false,
+    "rails-simplifier@maquina": true
   },
   "extraKnownMarketplaces": {
     "deseretbook": {
@@ -33,6 +34,12 @@
       "source": {
         "source": "github",
         "repo": "typesafe-ai/skills"
+      }
+    },
+    "maquina": {
+      "source": {
+        "source": "github",
+        "repo": "maquina-app/rails-claude-code"
       }
     }
   },
