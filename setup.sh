@@ -313,7 +313,6 @@ cask orbstack
 cask nikitabobko/tap/aerospace
 cask jordanbaird-ice
 cask ghostty
-cask krisp
 cask linear-linear
 cask notion
 cask bruno
@@ -558,7 +557,7 @@ login_item Slack
 login_item "Microsoft Teams"
 login_item Postgres
 login_item Bear
-login_item Krisp
+login_item Notion
 login_item Linear
 login_item Bruno
 login_item Run
