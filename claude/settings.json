@@ -21,7 +21,8 @@
     "ci-review@deseretbook": true,
     "linear-ticket-interview@deseretbook": true,
     "dev@deseretbook": false,
-    "rails-simplifier@maquina": true
+    "rails-simplifier@maquina": true,
+    "work-tiers@deseretbook": true
   },
   "extraKnownMarketplaces": {
     "deseretbook": {
