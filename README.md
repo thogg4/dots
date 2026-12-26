@@ -40,7 +40,7 @@ cd ~/dots
 ./setup.sh
 ```
 
-The script asks for your sudo password once at the start (Homebrew's installer, `.pkg` casks like Krisp, App Store apps, and adding fish to `/etc/shells` need it). Homebrew resets sudo's cached login whenever a `brew` command first needs root, so instead of relying on that cache the script hands sudo the password through a `SUDO_ASKPASS` helper. The password sits in a private temp file and is deleted as soon as the last step that needs root is done. Homebrew goes in `/opt/homebrew`.
+The script asks for your sudo password once at the start (Homebrew's installer, `.pkg` casks like Microsoft Teams, App Store apps, and adding fish to `/etc/shells` need it). Homebrew resets sudo's cached login whenever a `brew` command first needs root, so instead of relying on that cache the script hands sudo the password through a `SUDO_ASKPASS` helper. The password sits in a private temp file and is deleted as soon as the last step that needs root is done. Homebrew goes in `/opt/homebrew`.
 
 Every section and app runs, with no per-step questions. The only other prompts are the SSH key passphrase, the `gh` login, and whether to reboot at the end.
 
